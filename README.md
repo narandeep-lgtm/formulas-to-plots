@@ -11,3 +11,5 @@ Supports expressions like x**2, sin(x), exp(x), etc.
 Generates graph using Matplotlib
 
 Easy to use and beginner-friendly
+
+Definitely This is basic one.trying to make sure to make it advance
